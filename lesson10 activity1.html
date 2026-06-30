@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{font-family: fantasy;
+            background: lightpink;
+            padding: 30px;
+            text-align:center
+        }
+        h1{color:palegreen}
+        /*Sibling selector-styles the paragraph right after h1*/ 
+        h1+p{
+            background: violet;
+            padding: 30px;
+            border-radius: 39px;
+            color:rgb(43, 3, 43);
+            display: inline-block;
+        }
+        ul{padding 0;margin-top: 20px;}
+        ul>li
+        {list-style:none;
+            font-size: 20px;
+            font-weight: bold;
+            color: hotpink;
+            padding:10px 20px;
+            margin: 6px auto;
+            width: 260px; 
+            background: lavenderblush;
+            border-radius: 10px;
+        }
+        ul li:nth-child(3){
+            background: rgb(231, 193, 193);
+            color: rgb(50, 122, 98);
+        }
+        .desc{color: teal;
+            margin-top: 8px;
+            font-size: large;
+            max-width:400px;
+            margin-left: 20px auto;
+            margin-right: 20px auto;
+        }
+        .desc::first-letter{font-size: large;
+            color: rgb(84, 40, 84);
+            font-weight: larger;
+        }
+        .links{margin-top: 25px;} 
+        a{color:rgb(16, 100, 100);
+            text-decoration: underline;
+            font-size: large;
+            margin: 20px;
+            padding: 18px 25px;
+            border: 20px;
+            border-radius:20px;
+        }
+        a:hover{background:rgb(239, 161, 132);
+            color: rgb(219, 213, 211);
+        }
+        </style>
+</head>
+<body>
+    <h1>MY FOOD MENU</h1>
+    <p>EAT AS MANY AND AS MUCH AS YOU LIKE</p>
+    <ul>
+        <li>PIZZA</li>
+        <li>BURGER</li>
+        <li>MOMOS</li>
+        <li>BRIYANI</li>
+        <li>ICE CREAM</li>
+        </ul>
+        <p class="desc">EVERY DISH HAS IT'S OWN FLAVOUR AND TASTE,IT IS YOUR CHOICE TO PICK WHAT YOU LIKE TO HAVE</p>
+        <div class="links">
+            <a href="#">ORDER NOW</a>
+            <a href="#">SEE MORE</a>
+            </div>
+</body>
+</html>
